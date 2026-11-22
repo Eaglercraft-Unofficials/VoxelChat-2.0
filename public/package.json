@@ -2,7 +2,7 @@
   "name": "voxelchat public test",
   "version": "2.0.0",
   "private": true,
-  "description": "Static GitHub Pages AI chat and image generation interface",
+  "description": "Static GitHub Pages AI chat and image generation interface using Ollama and GPT",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js"
